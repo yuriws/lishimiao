@@ -1,0 +1,1 @@
+《我能召唤历史喵》接续：先读 C:/Users/admin/.workbuddy/skills/novel-gender-swap/SKILL.md 及同包 references/init.md、references/execution-memory.md，再读本项目 README.md、feasibility.md、GLOSSARY.md、RULES.md；正文权威来源与进度按 README，原著副本仅在本机 source/原著.txt，换环境先确认方法及原著可用；只按已确认决定执行。
